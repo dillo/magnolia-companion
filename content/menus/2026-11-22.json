@@ -1,0 +1,610 @@
+{
+  "weekOf": "2026-11-22",
+  "sourceScan": "scans/2026-11-22-menu.jpeg",
+  "alwaysAvailable": [
+    "Milk offered at every meal"
+  ],
+  "days": [
+    {
+      "date": "2026-11-22",
+      "breakfast": {
+        "items": [
+          {
+            "name": "Denver Omelet",
+            "kind": "main"
+          },
+          {
+            "name": "Hash Browns",
+            "kind": "side"
+          },
+          {
+            "name": "Fresh Fruit",
+            "kind": "side"
+          },
+          {
+            "name": "100% Juice",
+            "kind": "drink"
+          },
+          {
+            "name": "Whole Grain Toast",
+            "kind": "side"
+          }
+        ]
+      },
+      "lunch": {
+        "items": [
+          {
+            "name": "Green Salad",
+            "kind": "side"
+          },
+          {
+            "name": "Garlic Broiled Chicken Breast",
+            "kind": "main"
+          },
+          {
+            "name": "Seasoned Pot Roast",
+            "kind": "main"
+          },
+          {
+            "name": "Garlic Mashed Potatoes",
+            "kind": "side"
+          },
+          {
+            "name": "Italian Peas",
+            "kind": "side"
+          },
+          {
+            "name": "Baked Roll",
+            "kind": "side"
+          },
+          {
+            "name": "Carrot Cake",
+            "kind": "dessert"
+          }
+        ]
+      },
+      "dinner": {
+        "items": [
+          {
+            "name": "Basil Tomato Soup",
+            "kind": "main"
+          },
+          {
+            "name": "Cheese Ravioli with Pasta Sauce",
+            "kind": "main"
+          },
+          {
+            "name": "Chicken Alfredo Pasta",
+            "kind": "main"
+          },
+          {
+            "name": "Buttered Noodles",
+            "kind": "side"
+          },
+          {
+            "name": "Pears",
+            "kind": "side"
+          },
+          {
+            "name": "Green Beans",
+            "kind": "side"
+          },
+          {
+            "name": "Chocolate Chip Cookie",
+            "kind": "dessert"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "breakfast": {
+        "items": [
+          {
+            "name": "Bacon and Egg Casserole",
+            "kind": "main"
+          },
+          {
+            "name": "Fresh Fruit",
+            "kind": "side"
+          },
+          {
+            "name": "100% Juice",
+            "kind": "drink"
+          },
+          {
+            "name": "Whole Grain Toast",
+            "kind": "side"
+          }
+        ]
+      },
+      "lunch": {
+        "items": [
+          {
+            "name": "Green Salad",
+            "kind": "side"
+          },
+          {
+            "name": "Maple Crusted Pork Roast",
+            "kind": "main"
+          },
+          {
+            "name": "Classic Salisbury Steak and Gravy",
+            "kind": "main"
+          },
+          {
+            "name": "Baked Sweet Potato",
+            "kind": "side"
+          },
+          {
+            "name": "Pinto Beans",
+            "kind": "side"
+          },
+          {
+            "name": "Baked Roll",
+            "kind": "side"
+          },
+          {
+            "name": "Blueberry Coffee Cake",
+            "kind": "dessert"
+          }
+        ]
+      },
+      "dinner": {
+        "items": [
+          {
+            "name": "Garden Vegetable Soup",
+            "kind": "main"
+          },
+          {
+            "name": "Beer Battered Cod",
+            "kind": "main"
+          },
+          {
+            "name": "French Dip Sandwich",
+            "kind": "main"
+          },
+          {
+            "name": "French Fries",
+            "kind": "side"
+          },
+          {
+            "name": "Mixed Vegetables",
+            "kind": "side"
+          },
+          {
+            "name": "Buckeye Brownies",
+            "kind": "dessert"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "breakfast": {
+        "items": [
+          {
+            "name": "Brown Sugar French Toast",
+            "kind": "main"
+          },
+          {
+            "name": "Sausage Link",
+            "kind": "side"
+          },
+          {
+            "name": "Fresh Fruit",
+            "kind": "side"
+          },
+          {
+            "name": "100% Juice",
+            "kind": "drink"
+          }
+        ]
+      },
+      "lunch": {
+        "items": [
+          {
+            "name": "THANKSGIVING",
+            "kind": "main"
+          },
+          {
+            "name": "Green Salad",
+            "kind": "side"
+          },
+          {
+            "name": "Slow Roasted Carved Turkey",
+            "kind": "main"
+          },
+          {
+            "name": "Honey Glazed Ham",
+            "kind": "main"
+          },
+          {
+            "name": "Sage Stuffing",
+            "kind": "side"
+          },
+          {
+            "name": "Cranberry Sauce",
+            "kind": "side"
+          },
+          {
+            "name": "Green Bean Casserole",
+            "kind": "side"
+          },
+          {
+            "name": "Baked Roll",
+            "kind": "side"
+          },
+          {
+            "name": "Pecan Pie",
+            "kind": "dessert"
+          }
+        ]
+      },
+      "dinner": {
+        "items": [
+          {
+            "name": "Cream of Broccoli Soup",
+            "kind": "main"
+          },
+          {
+            "name": "Autumn Chicken Chopped Salad",
+            "kind": "main"
+          },
+          {
+            "name": "BBQ Pulled Pork on a Bun",
+            "kind": "main"
+          },
+          {
+            "name": "Baked Beans",
+            "kind": "side"
+          },
+          {
+            "name": "Coleslaw",
+            "kind": "side"
+          },
+          {
+            "name": "Apple Cake",
+            "kind": "dessert"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "breakfast": {
+        "items": [
+          {
+            "name": "Cinnamon and Sugar Oatmeal",
+            "kind": "main"
+          },
+          {
+            "name": "Egg of Choice",
+            "kind": "main"
+          },
+          {
+            "name": "Fresh Fruit",
+            "kind": "side"
+          },
+          {
+            "name": "100% Juice",
+            "kind": "drink"
+          }
+        ]
+      },
+      "lunch": {
+        "items": [
+          {
+            "name": "Green Salad",
+            "kind": "side"
+          },
+          {
+            "name": "Blackened Fish or Peach Glazed Pork Chop",
+            "kind": "main"
+          },
+          {
+            "name": "Classic Mashed Potatoes",
+            "kind": "side"
+          },
+          {
+            "name": "Baked Squash",
+            "kind": "side"
+          },
+          {
+            "name": "Baked Roll",
+            "kind": "side"
+          },
+          {
+            "name": "Apple Cobbler",
+            "kind": "dessert"
+          }
+        ]
+      },
+      "dinner": {
+        "items": [
+          {
+            "name": "Homestyle Vegetable Soup",
+            "kind": "main"
+          },
+          {
+            "name": "Shepherd's Pie",
+            "kind": "main"
+          },
+          {
+            "name": "BLT Sandwich",
+            "kind": "main"
+          },
+          {
+            "name": "Fruit Medley",
+            "kind": "side"
+          },
+          {
+            "name": "Lemon Buttered Broccoli",
+            "kind": "side"
+          },
+          {
+            "name": "Vanilla Ice Cream",
+            "kind": "dessert"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "breakfast": {
+        "items": [
+          {
+            "name": "Cheesy Scrambled Eggs",
+            "kind": "main"
+          },
+          {
+            "name": "Sausage Link",
+            "kind": "side"
+          },
+          {
+            "name": "Fresh Fruit",
+            "kind": "side"
+          },
+          {
+            "name": "100% Juice",
+            "kind": "drink"
+          },
+          {
+            "name": "Whole Grain Toast",
+            "kind": "side"
+          }
+        ]
+      },
+      "lunch": {
+        "items": [
+          {
+            "name": "Green Salad",
+            "kind": "side"
+          },
+          {
+            "name": "Brown Sugar Meatloaf or Biscuit Chicken Pot Pie",
+            "kind": "main"
+          },
+          {
+            "name": "Herb Roasted Red Potatoes",
+            "kind": "side"
+          },
+          {
+            "name": "Chef's Sauteed Vegetable",
+            "kind": "side"
+          },
+          {
+            "name": "Garlic Bread",
+            "kind": "side"
+          },
+          {
+            "name": "Apple Cobbler",
+            "kind": "dessert"
+          }
+        ]
+      },
+      "dinner": {
+        "items": [
+          {
+            "name": "Soup Du Jour",
+            "kind": "main"
+          },
+          {
+            "name": "Classic Turkey Sandwich",
+            "kind": "main"
+          },
+          {
+            "name": "Ham and Swiss Sandwich",
+            "kind": "main"
+          },
+          {
+            "name": "Chips",
+            "kind": "side"
+          },
+          {
+            "name": "Fresh Fruit",
+            "kind": "side"
+          },
+          {
+            "name": "Celery Sticks",
+            "kind": "side"
+          },
+          {
+            "name": "Homemade Cookie",
+            "kind": "dessert"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "breakfast": {
+        "items": [
+          {
+            "name": "English Muffin Breakfast Sandwich",
+            "kind": "main"
+          },
+          {
+            "name": "Hash Browns",
+            "kind": "side"
+          },
+          {
+            "name": "Fresh Fruit",
+            "kind": "side"
+          },
+          {
+            "name": "100% Juice",
+            "kind": "drink"
+          }
+        ]
+      },
+      "lunch": {
+        "items": [
+          {
+            "name": "Green Salad",
+            "kind": "side"
+          },
+          {
+            "name": "Baked Salmon with Basil Cream Sauce",
+            "kind": "main"
+          },
+          {
+            "name": "Baked Chicken Over Rice",
+            "kind": "main"
+          },
+          {
+            "name": "Dirty Rice",
+            "kind": "side"
+          },
+          {
+            "name": "Baby Carrots",
+            "kind": "side"
+          },
+          {
+            "name": "Baked Roll",
+            "kind": "side"
+          },
+          {
+            "name": "Peanut Butter Brownie",
+            "kind": "dessert"
+          }
+        ]
+      },
+      "dinner": {
+        "items": [
+          {
+            "name": "Lentil Soup",
+            "kind": "main"
+          },
+          {
+            "name": "Ham Melt",
+            "kind": "main"
+          },
+          {
+            "name": "Sausage and Rice Casserole",
+            "kind": "main"
+          },
+          {
+            "name": "Watermelon",
+            "kind": "side"
+          },
+          {
+            "name": "Coleslaw Vinaigrette",
+            "kind": "side"
+          },
+          {
+            "name": "Ice Cream",
+            "kind": "dessert"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "breakfast": {
+        "items": [
+          {
+            "name": "Buttermilk Pancakes",
+            "kind": "main"
+          },
+          {
+            "name": "Bacon",
+            "kind": "side"
+          },
+          {
+            "name": "Fresh Fruit",
+            "kind": "side"
+          },
+          {
+            "name": "100% Juice",
+            "kind": "drink"
+          }
+        ]
+      },
+      "lunch": {
+        "items": [
+          {
+            "name": "Green Salad",
+            "kind": "side"
+          },
+          {
+            "name": "Breaded Parmesan Pork Chop",
+            "kind": "main"
+          },
+          {
+            "name": "Beef Barley Soup",
+            "kind": "main"
+          },
+          {
+            "name": "Smashed Red Potatoes",
+            "kind": "side"
+          },
+          {
+            "name": "Capri Blend",
+            "kind": "side"
+          },
+          {
+            "name": "Baked Roll",
+            "kind": "side"
+          },
+          {
+            "name": "SF Dessert",
+            "kind": "dessert"
+          }
+        ]
+      },
+      "dinner": {
+        "items": [
+          {
+            "name": "Pasta Fagioli Soup",
+            "kind": "main"
+          },
+          {
+            "name": "Pepperoni and Mushroom Pizza",
+            "kind": "main"
+          },
+          {
+            "name": "Creamy Italian Shells",
+            "kind": "main"
+          },
+          {
+            "name": "Grapes",
+            "kind": "side"
+          },
+          {
+            "name": "Tossed Vegetable Salad",
+            "kind": "side"
+          },
+          {
+            "name": "Garlic Bread",
+            "kind": "side"
+          },
+          {
+            "name": "Fresh Banana Cream Pie",
+            "kind": "dessert"
+          }
+        ]
+      }
+    }
+  ]
+}
