@@ -1,8 +1,10 @@
+"use client";
+
 import Link from "next/link";
-import { medicationRefillReminderFor } from "@/lib/reminders";
+import { useMedicationRefillReminder } from "@/components/useMedicationRefillReminder";
 
 export default function MedicationRefillReminder({ date }: { date: string }) {
-  const reminder = medicationRefillReminderFor(date);
+  const { reminder, acknowledge } = useMedicationRefillReminder(date);
   if (!reminder) return null;
 
   return (
@@ -18,7 +20,7 @@ export default function MedicationRefillReminder({ date }: { date: string }) {
       </div>
 
       <div className="min-w-0">
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-display text-lg font-semibold leading-tight text-ink">
             Refill pill box
           </h2>
@@ -26,12 +28,22 @@ export default function MedicationRefillReminder({ date }: { date: string }) {
             Weekend task
           </span>
         </div>
-        <Link
-          href="/medications"
-          className="mt-0.5 inline-flex min-h-11 items-center font-semibold leading-snug text-copper underline-offset-4 hover:underline"
-        >
-          See amounts and times on your Medications page
-        </Link>
+        <div className="mt-0.5 flex flex-wrap items-center gap-x-3">
+          <Link
+            href="/medications"
+            className="inline-flex min-h-11 items-center font-semibold leading-snug text-copper underline-offset-4 hover:underline"
+          >
+            See amounts and times on your Medications page
+          </Link>
+          <button
+            type="button"
+            aria-label="Mark pill box as refilled and hide reminder"
+            onClick={acknowledge}
+            className="ml-auto inline-flex min-h-11 shrink-0 items-center font-semibold text-copper underline-offset-4 hover:underline"
+          >
+            I&apos;ve refilled
+          </button>
+        </div>
       </div>
     </section>
   );

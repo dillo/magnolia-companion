@@ -12,12 +12,7 @@ describe("medications", () => {
       {
         period: "morning",
         amount: "112 mcg",
-        days: ["monday", "tuesday", "wednesday", "thursday", "friday"],
-      },
-      {
-        period: "morning",
-        amount: "125 mcg",
-        days: ["saturday", "sunday"],
+        days: ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"],
       },
     ]);
 

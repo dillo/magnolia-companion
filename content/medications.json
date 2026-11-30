@@ -39,7 +39,7 @@
       "purpose": "Blood pressure",
       "doses": [
         {
-          "period": "morning",
+          "period": "evening",
           "amount": "50 mg",
           "days": [
             "monday",
@@ -126,13 +126,7 @@
             "tuesday",
             "wednesday",
             "thursday",
-            "friday"
-          ]
-        },
-        {
-          "period": "morning",
-          "amount": "125 mcg",
-          "days": [
+            "friday",
             "saturday",
             "sunday"
           ]

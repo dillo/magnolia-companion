@@ -186,9 +186,9 @@ test("medications: morning and evening routines preserve special schedules", asy
     has: page.getByRole("heading", { name: "Levothyroxine" }),
   });
   await expect(levothyroxine.getByText("112 mcg")).toBeVisible();
-  await expect(levothyroxine.getByText("Monday–Friday")).toBeVisible();
-  await expect(levothyroxine.getByText("125 mcg")).toBeVisible();
-  await expect(levothyroxine.getByText("Saturday & Sunday")).toBeVisible();
+  await expect(levothyroxine.getByText("Every day")).toBeVisible();
+  await expect(page.getByText("125 mcg")).toHaveCount(0);
+  await expect(morning.getByRole("heading", { name: "Metoprolol Succinate ER" })).toHaveCount(0);
 
   await eveningTab.click();
   await expect(eveningTab).toHaveAttribute("aria-selected", "true");
@@ -197,7 +197,7 @@ test("medications: morning and evening routines preserve special schedules", asy
     has: page.getByRole("heading", { name: "Ciprofloxacin" }),
   });
   await expect(ciprofloxacin.getByText("Monday, Wednesday & Friday only")).toBeVisible();
-  await expect(evening.getByRole("heading", { name: "Metoprolol Succinate ER" })).toHaveCount(0);
+  await expect(evening.getByRole("heading", { name: "Metoprolol Succinate ER" })).toBeVisible();
 
   const allMedications = page.getByRole("heading", { name: "All medications" }).locator("..").locator("..");
   await expect(allMedications.getByRole("heading", { name: "Tylenol 8 HR Arthritis Pain" })).toBeVisible();
@@ -639,3 +639,41 @@ test("mobile: accessibility dialog closes from the blank space above navigation"
   await page.mouse.click(dialogBox!.x + 8, triggerBox!.y + triggerBox!.height / 2);
   await expect(dialog).not.toBeVisible();
 });
+
+for (const source of ["Home", "notifications"] as const) {
+  test(`medication refill reminder: dismissal from ${source} persists for the weekend and resets`, async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.clock.install({ time: new Date("2026-08-01T16:00:00Z") });
+    await page.goto("/");
+
+    if (source === "notifications") {
+      await page.getByRole("button", { name: "Show notifications" }).click();
+      await page.getByRole("dialog", { name: "Notifications" })
+        .getByRole("button", { name: "Mark pill box as refilled and hide reminder" }).click();
+      await expect(page.getByRole("dialog", { name: "Notifications" })
+        .getByRole("heading", { name: "Refill pill box" })).toHaveCount(0);
+      await page.keyboard.press("Escape");
+    } else {
+      await page.getByRole("region", { name: "Medication refill reminder" })
+        .getByRole("button", { name: "Mark pill box as refilled and hide reminder" }).click();
+    }
+    await expect(page.getByRole("region", { name: "Medication refill reminder" })).toHaveCount(0);
+    await page.getByRole("tab", { name: "Meals" }).click();
+    await expect(page.getByRole("region", { name: "Medication refill reminder" })).toHaveCount(0);
+
+    await page.clock.setSystemTime(new Date("2026-08-02T16:00:00Z"));
+    await page.reload();
+    await expect(page.getByRole("region", { name: "Medication refill reminder" })).toHaveCount(0);
+    await page.getByRole("button", { name: "Show notifications" }).click();
+    await expect(page.getByRole("dialog", { name: "Notifications" })
+      .getByRole("heading", { name: "Refill pill box" })).toHaveCount(0);
+    await page.keyboard.press("Escape");
+
+    await page.clock.setSystemTime(new Date("2026-08-08T16:00:00Z"));
+    await page.reload();
+    await expect(page.getByRole("region", { name: "Medication refill reminder" })).toBeVisible();
+    await page.getByRole("button", { name: "Show notifications" }).click();
+    await expect(page.getByRole("dialog", { name: "Notifications" })
+      .getByRole("heading", { name: "Refill pill box" })).toBeVisible();
+  });
+}

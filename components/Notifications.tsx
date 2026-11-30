@@ -10,7 +10,7 @@ import {
   shortMonthOfISO,
 } from "@/lib/dates";
 import { upcomingHolidays } from "@/lib/lookup";
-import { medicationRefillReminderFor } from "@/lib/reminders";
+import { useMedicationRefillReminder } from "@/components/useMedicationRefillReminder";
 import { useToday } from "@/components/useToday";
 import { useRentReminder } from "@/components/useRentReminder";
 import RentPaymentSummary from "@/components/RentPaymentSummary";
@@ -34,7 +34,7 @@ export default function Notifications({ holidays }: { holidays: Holiday[] }) {
 
   const nextHoliday = today ? upcomingHolidays(holidays, today, 1)[0] ?? null : null;
   const { reminder: rentReminder } = useRentReminder(today ?? "");
-  const medicationRefillReminder = today ? medicationRefillReminderFor(today) : null;
+  const { reminder: medicationRefillReminder, acknowledge: acknowledgeRefill } = useMedicationRefillReminder(today ?? "");
   const holidayInDays = today && nextHoliday ? daysUntil(today, nextHoliday.startDate) : null;
   const holidaySoon = holidayInDays !== null && holidayInDays <= 30;
   const prominent = medicationRefillReminder !== null || rentReminder !== null || holidaySoon;
@@ -172,13 +172,23 @@ export default function Notifications({ holidays }: { holidays: Holiday[] }) {
                       >
                         <MedicationRefillIcon />
                       </div>
-                      <div className="flex min-w-0 items-center justify-between gap-3">
-                        <h3 className="min-w-0 font-semibold leading-tight text-ink">
-                          Refill pill box
-                        </h3>
-                        <span className="shrink-0 whitespace-nowrap rounded-full bg-copper px-2 py-0.5 text-[13px] font-bold text-petal">
-                          Weekend task
-                        </span>
+                      <div className="min-w-0">
+                        <div className="flex flex-wrap items-center justify-between gap-3">
+                          <h3 className="min-w-0 font-semibold leading-tight text-ink">
+                            Refill pill box
+                          </h3>
+                          <span className="shrink-0 whitespace-nowrap rounded-full bg-copper px-2 py-0.5 text-[13px] font-bold text-petal">
+                            Weekend task
+                          </span>
+                        </div>
+                        <button
+                          type="button"
+                          aria-label="Mark pill box as refilled and hide reminder"
+                          onClick={acknowledgeRefill}
+                          className="inline-flex min-h-11 items-center font-semibold text-copper underline-offset-4 hover:underline"
+                        >
+                          I&apos;ve refilled
+                        </button>
                       </div>
                     </article>
                   )}
